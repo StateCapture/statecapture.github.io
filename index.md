@@ -25,11 +25,11 @@ Prepaid electricity in South Africa is sold on a **Block Tariff** (inclined bloc
 ## ✨ Features
 
 * **💸 Dynamic Dashboard:**
-  * View total spend and unit yields across four timeframes:
-    * **This Month** 💸
+  * View total spend and unit yields across differnt timeframes:
+    * **This Month So Far** 💸
+    * **Averages** 🤌 (daily, weekly or monthly)
     * **Last 12 Months** 📈
     * **All Time** 🕰️
-    * **Monthly Average** 🤌
 * **📊 Step-Tariff Engine:**
   * Accounts for cumulative purchases in the current month to correctly calculate tier-based yield.
   * Displays a full breakdown of how your purchase is split across tariff blocks.
