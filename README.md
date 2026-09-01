@@ -9,6 +9,14 @@ Prepaid electricity in South Africa is sold on a **Block Tariff** (inclined bloc
 
 ---
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=za.co.statecapture.android">
+    <img alt="Get it on Google Play" src="assets/GetItOnGooglePlay_Badge_Web_color_English.png" height="60"/>
+  </a>
+</p>
+
+---
+
 ## ✨ Features
 
 * **💸 Dynamic Dashboard:**
@@ -37,12 +45,6 @@ Prepaid electricity in South Africa is sold on a **Block Tariff** (inclined bloc
   * Periodically pulls and caches up-to-date tariff JSON configurations from a public repository.
 * **📢 Feedback and Contributions:**
   * Suggest missing municipalities or submit updates for incorrect tariff data.
-
----
-
-Download from the [Google Play Store](https://play.google.com/store/apps/details?id=za.co.statecapture.android)
-
----
 
 ## ⚖️ Disclaimer
 *State Capture is provided free of charge, "as is," without any warranties, guarantees, or liabilities. All calculations are estimations. Please cross-verify your municipality's rates if you experience discrepancies.*
