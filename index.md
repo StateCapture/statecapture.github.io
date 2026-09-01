@@ -8,7 +8,7 @@ title: State Capture
 > Capture the State of your Prepaid utilities.
 > *The official commission of inquiry into your next kilowatt.*
 
-**State Capture** is a modern, premium Android application built to help South African consumers calculate prepaid electricity yields, track cumulative monthly spending, and optimize their utility costs. 
+**State Capture** is a free, modern Android application built to help South African consumers calculate prepaid electricity yields, track cumulative monthly spending, and optimize their utility costs. 
 
 Prepaid electricity in South Africa is sold on a **Block Tariff** (inclined block tariff) structure where the rate per kWh increases the more units you purchase during a calendar month. **State Capture** automatically tracks your purchases, calculates which tier you are currently on, and gives you the exact yield for your next purchase.
 
