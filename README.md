@@ -1,3 +1,8 @@
+---
+layout: default
+title: State Capture
+---
+
 # ⚡ State Capture
 
 > Capture the State of your Prepaid utilities.
